@@ -1,0 +1,19 @@
+# java-tenant-release-buckets-multi-tenant-devtools-java-x
+
+> Spring-style Java service for tenant-scoped build release manifests.
+
+## What this repository proves
+
+User outcome: A runnable service that connects tenant build events to bucket creation, signed release uploads, and diagnostics.
+Use case: tenant-release-storage
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: java
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `storage.object.presign`
+
+Infrai capabilities used: storage.bucket.create, storage.object.presign, storage.object.head
+Runnable entry points: see README.md
+Verification sources: `src/test/java/devtools/ReleaseServiceTest.java`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
